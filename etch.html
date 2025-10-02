@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid and Giggle</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mouse+Memoirs&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="st.css">
+</head>
+<body>
+    <div class="heading">Grid and Giggle</div>
+    <div class="con">
+        <div class="button">
+            <div class="name" id="dark">Dark</div>
+            <div class="name">
+                <label for="colorpicker">Pick</label>
+                <input type="color" id="colorpicker"> 
+            </div>
+            <div class="name" id="rain">Rainbow</div>
+            <div class="name" id="gray">GrayScale</div>
+            <div class="name" id="erase">Eraser</div>
+            <div class="name" id="clear">Clear</div>
+            <div class="slider-container">
+                
+                <input type="range" id="size-slider" min="2" max="64" value="16">
+                <label id="size-label" for="size-slider">16 x 16</label>
+            </div>
+        </div>
+        <div class="grid"></div>
+        
+
+    </div>
+    
+    <script src="js.js"></script>
+</body>
+</html>
